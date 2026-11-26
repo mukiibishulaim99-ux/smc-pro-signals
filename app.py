@@ -29,7 +29,7 @@ FRAMES = {
 def get_candles(symbol, tf):
     if symbol == "BTCUSD":
         interval = FRAMES[tf][1]
-        url = "https://api.binance.com/api/v3/klines"
+        url = "https://data-api.binance.vision/api/v3/klines"
         r = requests.get(url, params={
             "symbol": "BTCUSDT", "interval": interval, "limit": 250
         }, timeout=15)
